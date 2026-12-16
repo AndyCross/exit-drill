@@ -2,7 +2,7 @@
 
 Rehearse leaving a closed model API. `exitdrill` runs one set of eval cases against the API you use today and against an open-weight model you could switch to, and reports what broke: which cases the API passes and the fallback fails, and why.
 
-It is the practical half of [When the API Gets Switched Off](https://stepinto.dev/sovereignty/when-the-api-gets-switched-off/). A fallback nobody has run is in the same state as a backup nobody has restored. The write-up, with the results of the runs saved here, is [I Rehearsed Losing Claude and a MacBook Kept 48 of 50 Tasks](https://stepinto.dev/sovereignty/i-rehearsed-losing-claude-and-a-macbook-kept-48-of-50-tasks/).
+It is the practical half of [When the API Gets Switched Off](https://stepinto.dev/sovereignty/when-the-api-gets-switched-off/). A fallback nobody has run is in the same state as a backup nobody has restored. The write-up, with the results of the runs saved here, is [I Rehearsed Losing Claude and a Local Model Passed 96% of Tasks](https://stepinto.dev/sovereignty/i-rehearsed-losing-claude-and-a-local-model-passed-96-of-tasks/).
 
 ## What it does
 
