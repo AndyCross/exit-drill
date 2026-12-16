@@ -1,0 +1,23 @@
+# Copy to targets.toml. The first table is the API you depend on today; every
+# other table is a fallback you could switch to. The drill runs the same cases
+# against all of them.
+
+[primary]
+provider = "anthropic"            # the key comes from ANTHROPIC_API_KEY or `ant auth login`
+model = "claude-opus-5-5"
+effort = "low"
+concurrency = 4
+
+# Open weights behind anything that speaks the OpenAI chat format:
+# llama-server, vLLM, Ollama, LM Studio.
+[qwen]
+provider = "openai-compatible"
+base_url = "http://localhost:8080/v1"
+model = "qwen3.8-27b"
+params = { temperature = 0 }
+timeout = 300
+
+[drill]
+# The drill fails if a fallback passes fewer cases than this share of what the
+# primary passed, or if it fails any case marked "must" that the primary passed.
+threshold = 0.9

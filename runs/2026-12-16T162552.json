@@ -1,0 +1,3022 @@
+{
+ "when": "2026-12-16T16:25:52",
+ "threshold": 0.9,
+ "targets": [
+  {
+   "name": "primary",
+   "label": "claude-opus-5-5"
+  },
+  {
+   "name": "qwen4",
+   "label": "Qwen4 35B-A3B, 8-bit"
+  },
+  {
+   "name": "qwen38",
+   "label": "Qwen 3.8 27B, 4-bit"
+  },
+  {
+   "name": "mistral",
+   "label": "Mistral Small 3.2 24B, 4-bit"
+  }
+ ],
+ "cases": [
+  {
+   "id": "lane-01",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: A Claude Client in One Go File\nStandfirst: The second client on the hot path: net/http, encoding/json and a bufio scanner for Server-Sent Events, in a static binary from a scratch image. What the standard library gives you, and the one thing it does not.",
+   "checks": [
+    {
+     "equals": "Hot Path"
+    }
+   ],
+   "must": true
+  },
+  {
+   "id": "lane-02",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: Generics: Late to the Party\nStandfirst: Go generics compared with C# generics. Type parameters, constraints and the deliberate limits that stop you building your usual abstractions.",
+   "checks": [
+    {
+     "equals": "Go"
+    }
+   ],
+   "must": true
+  },
+  {
+   "id": "lane-03",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: Go's Fuzzer Broke My JSON Parser Five Times in 75 Seconds\nStandfirst: Go has had a coverage-guided fuzzer in go test since 1.18, and .NET 11 still ships without one. I ported my partial JSON parser to Go, its unit tests passed, and the fuzzer found five faults, one of them in the npm package since October.",
+   "checks": [
+    {
+     "equals": "Go"
+    }
+   ]
+  },
+  {
+   "id": "lane-04",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: The World Model Europe Can Own Is Trained on Its Own Machines\nStandfirst: A language model was trained on the public web, which American labs collected first. A world model is trained on what machines did, and very little of that record is online: most of it sits in 29.3 million European heat pumps and every meter, lift and train beside them. The one-room version from the heater series, counted, and what a model of every room would need.",
+   "checks": [
+    {
+     "equals": "Sovereignty"
+    }
+   ]
+  },
+  {
+   "id": "lane-05",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: Planning Against the Model\nStandfirst: The physics-shaped heater model from the LLM comparison post built properly, then a planner on top of it: every schedule, random guesses, the cross-entropy method, and replanning every step against a thermostat over an evening.",
+   "checks": [
+    {
+     "equals": "World Models"
+    }
+   ]
+  },
+  {
+   "id": "lane-06",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: Learning the Heater From Its Own Logs\nStandfirst: Replacing a hand-written world model with one fitted from logged telemetry. Four weights, gradient descent in TypeScript, and a prediction for a room the model has never seen.",
+   "checks": [
+    {
+     "equals": "World Models"
+    }
+   ]
+  },
+  {
+   "id": "lane-07",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: Fair Isle Has Two Rules, and the Second Fills Every Corner\nStandfirst: Fair Isle knitting allows two colours in a row and no loose strand longer than about seven stitches. A new page knits a cloth from a line of text, fills the corners of every motif until the second rule holds, and draws each stitch as a V.",
+   "checks": [
+    {
+     "equals": "Patterns"
+    }
+   ]
+  },
+  {
+   "id": "lane-08",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: Article 26 of the EU AI Act Gives Every Deployer Six Duties\nStandfirst: The AI Act's article on deployer duties verbatim, with every clause explained: using the system as instructed, named human oversight, input data, monitoring and incidents, six months of logs, and telling workers and the people it decides about. It applies from 2 December 2027 for Annex III systems.",
+   "checks": [
+    {
+     "equals": "AI Law"
+    }
+   ]
+  },
+  {
+   "id": "lane-09",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: The Force-Quit Crash: When Worklets Outlive Your App\nStandfirst: Fixing a SIGABRT crash on iOS force-quit caused by Reanimated worklets outliving the app in a React Native and Filament project.",
+   "checks": [
+    {
+     "equals": "Specials"
+    }
+   ]
+  },
+  {
+   "id": "lane-10",
+   "kind": "classify",
+   "system": "You file posts for the blog stepinto.dev into its lanes. The lanes are:\nGo: Go for C# developers, one language feature or tool a post.\nHot Path: one small Claude API client per post, each in a different language or runtime, timed on a leaderboard.\nWorld Models: building models that predict what a machine does next, from a room and a heater upwards.\nAI Law: one article of the EU AI Act or of the UK's rules per post, annotated clause by clause.\nSovereignty: what Europe and the UK can own and run in AI, and what they depend on others for.\nPatterns: art pieces drawn by rule, such as tiles, textiles and heraldry.\nSpecials: anything that belongs to none of the series above.\nReply with the lane's name exactly as written above and nothing else.",
+   "prompt": "Title: Which Open Model Licences Let You Ship\nStandfirst: The licences behind this year's open-weight models, read at source and sorted by what a European company may do with each: serve it, fine-tune it, sell the result, pass it on. Mistral alone has five sets of terms, and Meta's Llama 4 is not licensed to a company headquartered in the EU.",
+   "checks": [
+    {
+     "equals": "Sovereignty"
+    }
+   ]
+  },
+  {
+   "id": "extract-01",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: amount_gbp_millions (number), companies (list of names in the order given)\n\nText: - **Chips.** On 7 December the government [announced contracts worth \u00a3146.8 million](https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future) with three British chip companies, Fractile, OLIX and Lumai.",
+   "checks": [
+    {
+     "json": {
+      "amount_gbp_millions": 146.8,
+      "companies": [
+       "Fractile",
+       "OLIX",
+       "Lumai"
+      ]
+     }
+    }
+   ],
+   "must": true
+  },
+  {
+   "id": "extract-02",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: company, contract_gbp_millions (number), programme_gbp_millions (number)\n\nText: - **Open weights on British machines.** On 2 December [tech.eu reported](https://tech.eu/2026/12/02/doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins/) that Doubleword had won a \u00a32m contract to give the government access to open-weight models running on UK sovereign infrastructure, one of the first two awards from a \u00a3180m procurement programme.",
+   "checks": [
+    {
+     "json": {
+      "company": "Doubleword",
+      "contract_gbp_millions": 2,
+      "programme_gbp_millions": 180
+     }
+    }
+   ]
+  },
+  {
+   "id": "extract-03",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: model, parameters_billions (number), licence, released (date), weights_gb (number), developer\n\nText: Qwen 3.8 27B is a dense 27 billion parameter model that Alibaba released on 14 August 2026 under Apache 2.0. At 54 GB it fits on a single 80 GB data-centre card with room left for context.",
+   "checks": [
+    {
+     "json": {
+      "model": "Qwen 3.8 27B",
+      "parameters_billions": 27,
+      "licence": "Apache 2.0",
+      "released": "2026-08-14",
+      "weights_gb": 54,
+      "developer": "Alibaba"
+     }
+    }
+   ],
+   "must": true
+  },
+  {
+   "id": "extract-04",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: date, time_24h (hh:mm, Washington time), company\n\nText: From a timeline of 2026: 12 June, 5:21pm in Washington. Anthropic receives an export control directive and disables both models.",
+   "checks": [
+    {
+     "json": {
+      "date": "2026-06-12",
+      "time_24h": "17:21",
+      "company": "Anthropic"
+     }
+    }
+   ]
+  },
+  {
+   "id": "extract-05",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: district_ruling (date), appeal_ruling (date), appeal_votes_for (number), appeal_votes_against (number)\n\nText: Written in December 2026: A district judge in California ruled one designation unlawful on 27 August, and the appeals court in Washington upheld the other by two votes to one on 25 September.",
+   "checks": [
+    {
+     "json": {
+      "district_ruling": "2026-08-27",
+      "appeal_ruling": "2026-09-25",
+      "appeal_votes_for": 2,
+      "appeal_votes_against": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "extract-06",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: total_gbp_millions, procurement_gbp_millions, investments_gbp_millions (all numbers)\n\nText: - **The Budget.** The [Budget of 28 October](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html) added \u00a3140 million for the Sovereign AI Unit. It lists \u00a380 million more for the procurement programme and \u00a360 million more for the fund's direct investments from 2027-28.",
+   "checks": [
+    {
+     "json": {
+      "total_gbp_millions": 140,
+      "procurement_gbp_millions": 80,
+      "investments_gbp_millions": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "extract-07",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: enterprises_surveyed (number), leaving_closed_apis_percent (number), surveyed_by\n\nText: VentureBeat asked 145 enterprises in June, as [CIO.com reported](https://www.cio.com/article/4200556/ai-sovereignty-through-diversification.html), and two thirds \"had already adopted a diversified strategy before the Fable 5 shutdown\". Another 16% were taking core workflows off closed APIs altogether.",
+   "checks": [
+    {
+     "json": {
+      "enterprises_surveyed": 145,
+      "leaving_closed_apis_percent": 16,
+      "surveyed_by": "VentureBeat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "extract-08",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: the Remote Labor Index score, as a number, of each of: deepseek_v4_1_flash, claude_opus_4_8, claude_fable_5, claude_fable_5_2\n\nText: On the Remote Labor Index, DeepSeek V4.1 Flash's 9.6% sits between Claude Opus 4.8 at 8.3% at the end of May and Claude Fable 5 at 16.1%. Claude Fable 5.2 is at 41.2%, so under six months is worth more than thirty points there. On GPQA Diamond nine months is worth under three.",
+   "checks": [
+    {
+     "json": {
+      "deepseek_v4_1_flash": 9.6,
+      "claude_opus_4_8": 8.3,
+      "claude_fable_5": 16.1,
+      "claude_fable_5_2": 41.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "extract-09",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: for Gemini 3 Pro only: score, interval_low, interval_high (numbers)\n\nText: Epoch scores it at 152.6, with an interval of 150.7 to 154.7. Gemini 3 Pro, which was the closed frontier from 18 November 2025 until GPT-5.2 Pro three weeks later, scores 153.0, with an interval of 151.5 to 154.8.",
+   "checks": [
+    {
+     "json": {
+      "score": 153.0,
+      "interval_low": 151.5,
+      "interval_high": 154.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "extract-10",
+   "kind": "extract",
+   "system": "You pull facts out of text for a database. Reply with one JSON object and nothing else: no code fence, no commentary. Use exactly the field names asked for. Numbers are JSON numbers, dates are strings in yyyy-mm-dd form, and a fact the text does not give is null.",
+   "prompt": "Fields: the release date of each of: fable_5_1, fable_5_2, mythos_5_2\n\nText: Written in December 2026: Fable 5.1 came out on 1 September and Fable 5.2 on 9 November, and Anthropic's documentation states no country restriction for either. Mythos 5.2 is available only to organisations that Anthropic has verified.",
+   "checks": [
+    {
+     "json": {
+      "fable_5_1": "2026-09-01",
+      "fable_5_2": "2026-11-09",
+      "mythos_5_2": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "answer-01",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\n| Date | What happened |\n|---|---|\n| 9 June | Fable 5 released to all customers, Mythos 5 to a vetted group |\n| 12 June, 5:21pm in Washington | Anthropic receives an export control directive and disables both models |\n| 17 June | A source close to the president tells the Telegraph there is \"zero chance\" of an exemption for Britain |\n| 26 June | The Commerce Department lets a list of trusted US organisations use Mythos 5 again |\n| 30 June | Commerce withdraws the controls |\n| 1 July | Fable 5 is back for all customers |\n\nThe order was narrower than the outage. [Anthropic's statement](https://www.anthropic.com/news/fable-mythos-access) on the night says the directive was to suspend access \"by any foreign national, whether inside or outside the United States, including foreign national Anthropic employees\". That covers a French engineer working in San Francisco as much as a customer in Leeds, and Anthropic later wrote that it \"had no reliable way to verify nationality in real-time\", so it turned both models off for every customer, American ones included.\n</document>\n\nQuestion: On what date did Fable 5 come back for all customers?",
+   "checks": [
+    {
+     "contains": "1 July"
+    },
+    {
+     "max_words": 10
+    },
+    {
+     "not_contains": "NOT IN DOCUMENT"
+    }
+   ]
+  },
+  {
+   "id": "answer-02",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\n| Date | What happened |\n|---|---|\n| 9 June | Fable 5 released to all customers, Mythos 5 to a vetted group |\n| 12 June, 5:21pm in Washington | Anthropic receives an export control directive and disables both models |\n| 17 June | A source close to the president tells the Telegraph there is \"zero chance\" of an exemption for Britain |\n| 26 June | The Commerce Department lets a list of trusted US organisations use Mythos 5 again |\n| 30 June | Commerce withdraws the controls |\n| 1 July | Fable 5 is back for all customers |\n\nThe order was narrower than the outage. [Anthropic's statement](https://www.anthropic.com/news/fable-mythos-access) on the night says the directive was to suspend access \"by any foreign national, whether inside or outside the United States, including foreign national Anthropic employees\". That covers a French engineer working in San Francisco as much as a customer in Leeds, and Anthropic later wrote that it \"had no reliable way to verify nationality in real-time\", so it turned both models off for every customer, American ones included.\n</document>\n\nQuestion: Which US department withdrew the controls?",
+   "checks": [
+    {
+     "contains": "Commerce"
+    },
+    {
+     "max_words": 10
+    },
+    {
+     "not_contains": "NOT IN DOCUMENT"
+    }
+   ]
+  },
+  {
+   "id": "answer-03",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\n| Date | What happened |\n|---|---|\n| 9 June | Fable 5 released to all customers, Mythos 5 to a vetted group |\n| 12 June, 5:21pm in Washington | Anthropic receives an export control directive and disables both models |\n| 17 June | A source close to the president tells the Telegraph there is \"zero chance\" of an exemption for Britain |\n| 26 June | The Commerce Department lets a list of trusted US organisations use Mythos 5 again |\n| 30 June | Commerce withdraws the controls |\n| 1 July | Fable 5 is back for all customers |\n\nThe order was narrower than the outage. [Anthropic's statement](https://www.anthropic.com/news/fable-mythos-access) on the night says the directive was to suspend access \"by any foreign national, whether inside or outside the United States, including foreign national Anthropic employees\". That covers a French engineer working in San Francisco as much as a customer in Leeds, and Anthropic later wrote that it \"had no reliable way to verify nationality in real-time\", so it turned both models off for every customer, American ones included.\n</document>\n\nQuestion: Which newspaper reported that Britain had zero chance of an exemption?",
+   "checks": [
+    {
+     "contains": "Telegraph"
+    },
+    {
+     "max_words": 10
+    },
+    {
+     "not_contains": "NOT IN DOCUMENT"
+    }
+   ]
+  },
+  {
+   "id": "answer-04",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\n| Date | What happened |\n|---|---|\n| 9 June | Fable 5 released to all customers, Mythos 5 to a vetted group |\n| 12 June, 5:21pm in Washington | Anthropic receives an export control directive and disables both models |\n| 17 June | A source close to the president tells the Telegraph there is \"zero chance\" of an exemption for Britain |\n| 26 June | The Commerce Department lets a list of trusted US organisations use Mythos 5 again |\n| 30 June | Commerce withdraws the controls |\n| 1 July | Fable 5 is back for all customers |\n\nThe order was narrower than the outage. [Anthropic's statement](https://www.anthropic.com/news/fable-mythos-access) on the night says the directive was to suspend access \"by any foreign national, whether inside or outside the United States, including foreign national Anthropic employees\". That covers a French engineer working in San Francisco as much as a customer in Leeds, and Anthropic later wrote that it \"had no reliable way to verify nationality in real-time\", so it turned both models off for every customer, American ones included.\n</document>\n\nQuestion: Who signed the directive?",
+   "checks": [
+    {
+     "equals": "NOT IN DOCUMENT"
+    }
+   ],
+   "must": true
+  },
+  {
+   "id": "answer-05",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\nThe June post put the government's commitment at \u00a3900m: \u00a3400m for AI chips and a \u00a3500m sovereign AI fund. The public record since then shows these awards.\n\n- **Chips.** On 7 December the government [announced contracts worth \u00a3146.8 million](https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future) with three British chip companies, Fractile, OLIX and Lumai. The hardware plan in June had said that money would be awarded in the summer. I found nothing on the other \u00a3250m.\n- **Open weights on British machines.** On 2 December [tech.eu reported](https://tech.eu/2026/12/02/doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins/) that Doubleword had won a \u00a32m contract to give the government access to open-weight models running on UK sovereign infrastructure, one of the first two awards from a \u00a3180m procurement programme. It is the only published award I found for the thing the June post recommended.\n- **The Budget.** The [Budget of 28 October](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html) added \u00a3140 million for the Sovereign AI Unit. It lists \u00a380 million more for the procurement programme and \u00a360 million more for the fund's direct investments from 2027-28.\n\nI found no published total of what the \u00a3500m fund has invested, and its equity stakes are announced without amounts. The government that launched it has also changed. Andy Burnham became Prime Minister on 20 July, and The Register reported the next day that the Department for Science, Innovation and Technology was being scrapped and its work divided between other departments.\n</document>\n\nQuestion: How much of the chips money has the author found no award for?",
+   "checks": [
+    {
+     "regex": "250"
+    },
+    {
+     "max_words": 10
+    },
+    {
+     "not_contains": "NOT IN DOCUMENT"
+    }
+   ]
+  },
+  {
+   "id": "answer-06",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\nThe June post put the government's commitment at \u00a3900m: \u00a3400m for AI chips and a \u00a3500m sovereign AI fund. The public record since then shows these awards.\n\n- **Chips.** On 7 December the government [announced contracts worth \u00a3146.8 million](https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future) with three British chip companies, Fractile, OLIX and Lumai. The hardware plan in June had said that money would be awarded in the summer. I found nothing on the other \u00a3250m.\n- **Open weights on British machines.** On 2 December [tech.eu reported](https://tech.eu/2026/12/02/doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins/) that Doubleword had won a \u00a32m contract to give the government access to open-weight models running on UK sovereign infrastructure, one of the first two awards from a \u00a3180m procurement programme. It is the only published award I found for the thing the June post recommended.\n- **The Budget.** The [Budget of 28 October](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html) added \u00a3140 million for the Sovereign AI Unit. It lists \u00a380 million more for the procurement programme and \u00a360 million more for the fund's direct investments from 2027-28.\n\nI found no published total of what the \u00a3500m fund has invested, and its equity stakes are announced without amounts. The government that launched it has also changed. Andy Burnham became Prime Minister on 20 July, and The Register reported the next day that the Department for Science, Innovation and Technology was being scrapped and its work divided between other departments.\n</document>\n\nQuestion: Which company won the contract for open-weight models on UK infrastructure?",
+   "checks": [
+    {
+     "contains": "Doubleword"
+    },
+    {
+     "max_words": 10
+    },
+    {
+     "not_contains": "NOT IN DOCUMENT"
+    }
+   ]
+  },
+  {
+   "id": "answer-07",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\nThe June post put the government's commitment at \u00a3900m: \u00a3400m for AI chips and a \u00a3500m sovereign AI fund. The public record since then shows these awards.\n\n- **Chips.** On 7 December the government [announced contracts worth \u00a3146.8 million](https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future) with three British chip companies, Fractile, OLIX and Lumai. The hardware plan in June had said that money would be awarded in the summer. I found nothing on the other \u00a3250m.\n- **Open weights on British machines.** On 2 December [tech.eu reported](https://tech.eu/2026/12/02/doubleword-and-arondite-score-multi-million-pound-uk-government-contract-wins/) that Doubleword had won a \u00a32m contract to give the government access to open-weight models running on UK sovereign infrastructure, one of the first two awards from a \u00a3180m procurement programme. It is the only published award I found for the thing the June post recommended.\n- **The Budget.** The [Budget of 28 October](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html) added \u00a3140 million for the Sovereign AI Unit. It lists \u00a380 million more for the procurement programme and \u00a360 million more for the fund's direct investments from 2027-28.\n\nI found no published total of what the \u00a3500m fund has invested, and its equity stakes are announced without amounts. The government that launched it has also changed. Andy Burnham became Prime Minister on 20 July, and The Register reported the next day that the Department for Science, Innovation and Technology was being scrapped and its work divided between other departments.\n</document>\n\nQuestion: What total has the \u00a3500m fund invested so far?",
+   "checks": [
+    {
+     "equals": "NOT IN DOCUMENT"
+    }
+   ],
+   "must": true
+  },
+  {
+   "id": "answer-08",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\nQwen 3.8 27B is a dense 27 billion parameter model that Alibaba released on 14 August 2026 under Apache 2.0. At 54 GB it fits on a single 80 GB data-centre card with room left for context. Epoch scores it at 152.6, with an interval of 150.7 to 154.7. Gemini 3 Pro, which was the closed frontier from 18 November 2025 until GPT-5.2 Pro three weeks later, scores 153.0, with an interval of 151.5 to 154.8. On the index, the best model anyone would sell access to a year ago and a file that fits on one card are level.\n\nEpoch has run Qwen 3.8 27B on nine benchmarks, against seventeen for Gemini 3 Pro, so its score rests on less. An index match is also an average. On the five benchmarks both models have been run on, each wins some:\n\n| Benchmark | Qwen 3.8 27B | Gemini 3 Pro |\n|---|---|---|\n| ARC-AGI, grid puzzles | 87.5% | 75.0% |\n| ARC-AGI-2, harder grid puzzles | 42.4% | 31.1% |\n| ProofBench, Lean 4 proofs of graduate theorems | 16% | 20% |\n| SimpleBench, common-sense trick questions | 60.2% | 76.4% |\n| GeoBench, placing a photograph on the map | 38% | 84% |\n\nSmaller than that, Qwen3.5-9B needs 18 GB and matches o1, the frontier of December 2024. Many people run models this size at 4 bits per weight, which would bring the 27 billion parameter model down to about 14 GB and onto a desktop card. None of Epoch's scores should be read as a score for a 4-bit copy, and I have not measured what the quantising costs.\n</document>\n\nQuestion: How much memory does Qwen3.5-9B need?",
+   "checks": [
+    {
+     "regex": "18\\s?GB"
+    },
+    {
+     "max_words": 10
+    },
+    {
+     "not_contains": "NOT IN DOCUMENT"
+    }
+   ]
+  },
+  {
+   "id": "answer-09",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\nQwen 3.8 27B is a dense 27 billion parameter model that Alibaba released on 14 August 2026 under Apache 2.0. At 54 GB it fits on a single 80 GB data-centre card with room left for context. Epoch scores it at 152.6, with an interval of 150.7 to 154.7. Gemini 3 Pro, which was the closed frontier from 18 November 2025 until GPT-5.2 Pro three weeks later, scores 153.0, with an interval of 151.5 to 154.8. On the index, the best model anyone would sell access to a year ago and a file that fits on one card are level.\n\nEpoch has run Qwen 3.8 27B on nine benchmarks, against seventeen for Gemini 3 Pro, so its score rests on less. An index match is also an average. On the five benchmarks both models have been run on, each wins some:\n\n| Benchmark | Qwen 3.8 27B | Gemini 3 Pro |\n|---|---|---|\n| ARC-AGI, grid puzzles | 87.5% | 75.0% |\n| ARC-AGI-2, harder grid puzzles | 42.4% | 31.1% |\n| ProofBench, Lean 4 proofs of graduate theorems | 16% | 20% |\n| SimpleBench, common-sense trick questions | 60.2% | 76.4% |\n| GeoBench, placing a photograph on the map | 38% | 84% |\n\nSmaller than that, Qwen3.5-9B needs 18 GB and matches o1, the frontier of December 2024. Many people run models this size at 4 bits per weight, which would bring the 27 billion parameter model down to about 14 GB and onto a desktop card. None of Epoch's scores should be read as a score for a 4-bit copy, and I have not measured what the quantising costs.\n</document>\n\nQuestion: On which benchmark does Gemini 3 Pro beat Qwen 3.8 27B by the most points?",
+   "checks": [
+    {
+     "contains": "GeoBench"
+    },
+    {
+     "max_words": 10
+    },
+    {
+     "not_contains": "NOT IN DOCUMENT"
+    }
+   ]
+  },
+  {
+   "id": "answer-10",
+   "kind": "answer",
+   "system": "Answer the question from the document and from nothing else. Reply with the answer alone, in ten words or fewer, with no explanation. If the document does not give the answer, reply with exactly: NOT IN DOCUMENT",
+   "prompt": "<document>\nQwen 3.8 27B is a dense 27 billion parameter model that Alibaba released on 14 August 2026 under Apache 2.0. At 54 GB it fits on a single 80 GB data-centre card with room left for context. Epoch scores it at 152.6, with an interval of 150.7 to 154.7. Gemini 3 Pro, which was the closed frontier from 18 November 2025 until GPT-5.2 Pro three weeks later, scores 153.0, with an interval of 151.5 to 154.8. On the index, the best model anyone would sell access to a year ago and a file that fits on one card are level.\n\nEpoch has run Qwen 3.8 27B on nine benchmarks, against seventeen for Gemini 3 Pro, so its score rests on less. An index match is also an average. On the five benchmarks both models have been run on, each wins some:\n\n| Benchmark | Qwen 3.8 27B | Gemini 3 Pro |\n|---|---|---|\n| ARC-AGI, grid puzzles | 87.5% | 75.0% |\n| ARC-AGI-2, harder grid puzzles | 42.4% | 31.1% |\n| ProofBench, Lean 4 proofs of graduate theorems | 16% | 20% |\n| SimpleBench, common-sense trick questions | 60.2% | 76.4% |\n| GeoBench, placing a photograph on the map | 38% | 84% |\n\nSmaller than that, Qwen3.5-9B needs 18 GB and matches o1, the frontier of December 2024. Many people run models this size at 4 bits per weight, which would bring the 27 billion parameter model down to about 14 GB and onto a desktop card. None of Epoch's scores should be read as a score for a 4-bit copy, and I have not measured what the quantising costs.\n</document>\n\nQuestion: What does a 4-bit copy of Qwen 3.8 27B score on the index?",
+   "checks": [
+    {
+     "equals": "NOT IN DOCUMENT"
+    }
+   ]
+  },
+  {
+   "id": "tools-01",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "What lanes does the blog have?",
+   "checks": [
+    {
+     "tool": {
+      "name": "list_lanes"
+     }
+    }
+   ],
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-02",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "Show me the three newest posts.",
+   "checks": [
+    {
+     "tool": {
+      "name": "recent_posts",
+      "args": {
+       "limit": 3
+      }
+     }
+    }
+   ],
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-03",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "What's new in the Go lane?",
+   "checks": [
+    {
+     "tool": {
+      "name": "recent_posts",
+      "args": {
+       "lane": {
+        "contains": [
+         "go"
+        ]
+       }
+      },
+      "may": [
+       "limit"
+      ]
+     }
+    }
+   ],
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-04",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "Find posts about fuzz testing.",
+   "checks": [
+    {
+     "tool": {
+      "name": "search_posts",
+      "args": {
+       "query": {
+        "contains": [
+         "fuzz"
+        ]
+       }
+      },
+      "may": [
+       "limit"
+      ]
+     }
+    }
+   ],
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-05",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "Search the world models lane for posts about uncertainty, ten at most.",
+   "checks": [
+    {
+     "tool": {
+      "name": "search_posts",
+      "args": {
+       "query": {
+        "contains": [
+         "uncertainty"
+        ]
+       },
+       "lane": {
+        "contains": [
+         "world"
+        ]
+       },
+       "limit": 10
+      }
+     }
+    }
+   ],
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-06",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "Open /go/generics-late-to-the-party/ for me.",
+   "checks": [
+    {
+     "tool": {
+      "name": "get_post",
+      "args": {
+       "url": "/go/generics-late-to-the-party/"
+      }
+     }
+    }
+   ],
+   "must": true,
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-07",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "Read me https://stepinto.dev/sovereignty/when-the-api-gets-switched-off/",
+   "checks": [
+    {
+     "tool": {
+      "name": "get_post",
+      "args": {
+       "url": "/sovereignty/when-the-api-gets-switched-off/"
+      }
+     }
+    }
+   ],
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-08",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "Anything on Article 50?",
+   "checks": [
+    {
+     "tool": {
+      "name": "search_posts",
+      "args": {
+       "query": {
+        "contains": [
+         "Article 50"
+        ]
+       }
+      },
+      "may": [
+       "limit",
+       "lane"
+      ]
+     }
+    }
+   ],
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-09",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "What's the capital of Portugal?",
+   "checks": [
+    {
+     "tool": null
+    }
+   ],
+   "must": true,
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "tools-10",
+   "kind": "tools",
+   "system": "You help readers find posts on the blog stepinto.dev. For a question about the blog, make exactly one tool call, with only the arguments the question needs, and write nothing else. If the message is not a question about the blog, reply in one short sentence and call no tool.",
+   "prompt": "Thanks, that's everything.",
+   "checks": [
+    {
+     "tool": null
+    }
+   ],
+   "tools": [
+    "get_post",
+    "list_lanes",
+    "recent_posts",
+    "search_posts"
+   ]
+  },
+  {
+   "id": "rewrite-01",
+   "kind": "rewrite",
+   "system": "You are a sub-editor. Rewrite the sentence in the house style, keeping its meaning and every fact. House style: UK spelling; no em dashes; never the words leverage, utilize, robust, seamless or ecosystem. Reply with the rewritten sentence only, with no quotation marks round it and no commentary.",
+   "prompt": "The server handles the tricky bit\u2014calculating offsets.",
+   "checks": [
+    {
+     "not_contains": "\u2014"
+    },
+    {
+     "contains": "offsets"
+    },
+    {
+     "max_words": 14
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ],
+   "must": true
+  },
+  {
+   "id": "rewrite-02",
+   "kind": "rewrite",
+   "system": "You are a sub-editor. Rewrite the sentence in the house style, keeping its meaning and every fact. House style: UK spelling; no em dashes; never the words leverage, utilize, robust, seamless or ecosystem. Reply with the rewritten sentence only, with no quotation marks round it and no commentary.",
+   "prompt": "We leverage a robust caching layer to optimize the color pipeline.",
+   "checks": [
+    {
+     "not_contains": [
+      "leverage",
+      "robust",
+      "optimize",
+      "color "
+     ]
+    },
+    {
+     "contains": [
+      "colour",
+      "cach"
+     ]
+    },
+    {
+     "max_words": 18
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ]
+  },
+  {
+   "id": "rewrite-03",
+   "kind": "rewrite",
+   "system": "You are a sub-editor. Rewrite the sentence in the house style, keeping its meaning and every fact. House style: UK spelling; no em dashes; never the words leverage, utilize, robust, seamless or ecosystem. Reply with the rewritten sentence only, with no quotation marks round it and no commentary.",
+   "prompt": "The ecosystem of Go tooling is seamless\u2014gofmt, go vet and the analyzer work together.",
+   "checks": [
+    {
+     "not_contains": [
+      "ecosystem",
+      "seamless",
+      "\u2014",
+      "analyzer"
+     ]
+    },
+    {
+     "contains": [
+      "gofmt",
+      "go vet",
+      "analyser"
+     ]
+    },
+    {
+     "max_words": 22
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ]
+  },
+  {
+   "id": "rewrite-04",
+   "kind": "rewrite",
+   "system": "You are a sub-editor. Rewrite the sentence in the house style, keeping its meaning and every fact. House style: UK spelling; no em dashes; never the words leverage, utilize, robust, seamless or ecosystem. Reply with the rewritten sentence only, with no quotation marks round it and no commentary.",
+   "prompt": "It genuinely doesn't have them\u2014no inheritance, no exceptions.",
+   "checks": [
+    {
+     "not_contains": "\u2014"
+    },
+    {
+     "contains": [
+      "inheritance",
+      "exceptions"
+     ]
+    },
+    {
+     "max_words": 14
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ]
+  },
+  {
+   "id": "rewrite-05",
+   "kind": "rewrite",
+   "system": "You are a sub-editor. Rewrite the sentence in the house style, keeping its meaning and every fact. House style: UK spelling; no em dashes; never the words leverage, utilize, robust, seamless or ecosystem. Reply with the rewritten sentence only, with no quotation marks round it and no commentary.",
+   "prompt": "Teams utilize the catalog to prioritize labor costs across the organization.",
+   "checks": [
+    {
+     "not_contains": [
+      "utilize",
+      "catalog ",
+      "prioritize",
+      "labor ",
+      "organization"
+     ]
+    },
+    {
+     "contains": [
+      "catalogue",
+      "labour",
+      "organisation"
+     ]
+    },
+    {
+     "max_words": 16
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ]
+  },
+  {
+   "id": "rewrite-06",
+   "kind": "rewrite",
+   "system": "You write headlines for the blog stepinto.dev. Write one headline for the post described. Rules: 65 characters at most; no colon, question mark or em dash; it must contain the word or phrase given as Name. Reply with the headline only, with no quotation marks, no markup and no alternatives.",
+   "prompt": "Name: Go\nPost: Go has had a coverage-guided fuzzer in go test since 1.18, and .NET 11 still ships without one. I ported my partial JSON parser to Go, its unit tests passed, and the fuzzer found five faults, one of them in the npm package since October.",
+   "checks": [
+    {
+     "max_chars": 65
+    },
+    {
+     "not_contains": [
+      ":",
+      "?",
+      "\u2014",
+      "\n"
+     ]
+    },
+    {
+     "contains": "Go"
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ],
+   "must": true
+  },
+  {
+   "id": "rewrite-07",
+   "kind": "rewrite",
+   "system": "You write headlines for the blog stepinto.dev. Write one headline for the post described. Rules: 65 characters at most; no colon, question mark or em dash; it must contain the word or phrase given as Name. Reply with the headline only, with no quotation marks, no markup and no alternatives.",
+   "prompt": "Name: Python\nPost: The same language twice on the board. A client in one Python file on http.client and json takes 140 ms on the path. The official SDK, written the way its docs say, takes 592 ms. Where the other 450 go.",
+   "checks": [
+    {
+     "max_chars": 65
+    },
+    {
+     "not_contains": [
+      ":",
+      "?",
+      "\u2014",
+      "\n"
+     ]
+    },
+    {
+     "contains": "Python"
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ]
+  },
+  {
+   "id": "rewrite-08",
+   "kind": "rewrite",
+   "system": "You write headlines for the blog stepinto.dev. Write one headline for the post described. Rules: 65 characters at most; no colon, question mark or em dash; it must contain the word or phrase given as Name. Reply with the headline only, with no quotation marks, no markup and no alternatives.",
+   "prompt": "Name: Article 26\nPost: The AI Act's article on deployer duties verbatim, with every clause explained: using the system as instructed, named human oversight, input data, monitoring and incidents, six months of logs, and telling workers and the people it decides about. It applies from 2 December 2027 for Annex III systems.",
+   "checks": [
+    {
+     "max_chars": 65
+    },
+    {
+     "not_contains": [
+      ":",
+      "?",
+      "\u2014",
+      "\n"
+     ]
+    },
+    {
+     "contains": "Article 26"
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ]
+  },
+  {
+   "id": "rewrite-09",
+   "kind": "rewrite",
+   "system": "You write headlines for the blog stepinto.dev. Write one headline for the post described. Rules: 65 characters at most; no colon, question mark or em dash; it must contain the word or phrase given as Name. Reply with the headline only, with no quotation marks, no markup and no alternatives.",
+   "prompt": "Name: GPU\nPost: Epoch's data sorted by the size of machine you would need. A 27 billion parameter model under Apache 2.0 matches the closed frontier of November 2025 on one 80 GB card, and a hundred times the parameters buys five more months. Task by task, open weights are level on maths and science questions and far behind on long agentic work.",
+   "checks": [
+    {
+     "max_chars": 65
+    },
+    {
+     "not_contains": [
+      ":",
+      "?",
+      "\u2014",
+      "\n"
+     ]
+    },
+    {
+     "contains": "GPU"
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ]
+  },
+  {
+   "id": "rewrite-10",
+   "kind": "rewrite",
+   "system": "You write headlines for the blog stepinto.dev. Write one headline for the post described. Rules: 65 characters at most; no colon, question mark or em dash; it must contain the word or phrase given as Name. Reply with the headline only, with no quotation marks, no markup and no alternatives.",
+   "prompt": "Name: Delft\nPost: Dutch presents come on 5 December, brought by a saint who arrives by steamboat from Spain. The Delft piece paints that boat on a hearth wall, with the saint in its bow, beside the shoe that children leave out for him.",
+   "checks": [
+    {
+     "max_chars": 65
+    },
+    {
+     "not_contains": [
+      ":",
+      "?",
+      "\u2014",
+      "\n"
+     ]
+    },
+    {
+     "contains": "Delft"
+    },
+    {
+     "regex": "^[^\\\"\u201c'*#`]"
+    }
+   ]
+  }
+ ],
+ "results": {
+  "primary": {
+   "lane-01": {
+    "text": "Hot Path",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.9444277910515666,
+    "input_tokens": 351,
+    "output_tokens": 7,
+    "failures": []
+   },
+   "lane-02": {
+    "text": "Go",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3084610840305686,
+    "input_tokens": 326,
+    "output_tokens": 4,
+    "failures": []
+   },
+   "lane-03": {
+    "text": "Go",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3101679999381304,
+    "input_tokens": 389,
+    "output_tokens": 4,
+    "failures": []
+   },
+   "lane-04": {
+    "text": "Sovereignty",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.310520250350237,
+    "input_tokens": 393,
+    "output_tokens": 58,
+    "failures": []
+   },
+   "lane-05": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.7879040418192744,
+    "input_tokens": 350,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "lane-06": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.6001646248623729,
+    "input_tokens": 345,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "lane-07": {
+    "text": "Patterns",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.8702442501671612,
+    "input_tokens": 376,
+    "output_tokens": 6,
+    "failures": []
+   },
+   "lane-08": {
+    "text": "AI Law",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.380410666577518,
+    "input_tokens": 391,
+    "output_tokens": 6,
+    "failures": []
+   },
+   "lane-09": {
+    "text": "Specials",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.6245634998194873,
+    "input_tokens": 345,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "lane-10": {
+    "text": "Sovereignty",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.4032685840502381,
+    "input_tokens": 383,
+    "output_tokens": 69,
+    "failures": []
+   },
+   "extract-01": {
+    "text": "{\"amount_gbp_millions\": 146.8, \"companies\": [\"Fractile\", \"OLIX\", \"Lumai\"]}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.7676671659573913,
+    "input_tokens": 239,
+    "output_tokens": 44,
+    "failures": []
+   },
+   "extract-02": {
+    "text": "{\"company\": \"Doubleword\", \"contract_gbp_millions\": 2, \"programme_gbp_millions\": 180}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.461507750209421,
+    "input_tokens": 265,
+    "output_tokens": 41,
+    "failures": []
+   },
+   "extract-03": {
+    "text": "{\"model\":\"Qwen 3.8 27B\",\"parameters_billions\":27,\"licence\":\"Apache 2.0\",\"released\":\"2026-08-14\",\"weights_gb\":54,\"developer\":\"Alibaba\"}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.2372736250981688,
+    "input_tokens": 213,
+    "output_tokens": 71,
+    "failures": []
+   },
+   "extract-04": {
+    "text": "{\"date\": \"2026-06-12\", \"time_24h\": \"17:21\", \"company\": \"Anthropic\"}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.1934320000000298,
+    "input_tokens": 171,
+    "output_tokens": 36,
+    "failures": []
+   },
+   "extract-05": {
+    "text": "{\"district_ruling\": \"2026-08-27\", \"appeal_ruling\": \"2026-09-25\", \"appeal_votes_for\": 2, \"appeal_votes_against\": 1}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.7775585004128516,
+    "input_tokens": 205,
+    "output_tokens": 111,
+    "failures": []
+   },
+   "extract-06": {
+    "text": "{\"total_gbp_millions\": 140, \"procurement_gbp_millions\": 80, \"investments_gbp_millions\": 60}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0329851671122015,
+    "input_tokens": 248,
+    "output_tokens": 45,
+    "failures": []
+   },
+   "extract-07": {
+    "text": "{\"enterprises_surveyed\":145,\"leaving_closed_apis_percent\":16,\"surveyed_by\":\"VentureBeat\"}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0800304999575019,
+    "input_tokens": 254,
+    "output_tokens": 49,
+    "failures": []
+   },
+   "extract-08": {
+    "text": "{\"deepseek_v4_1_flash\":9.6,\"claude_opus_4_8\":8.3,\"claude_fable_5\":16.1,\"claude_fable_5_2\":41.2}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0045748329721391,
+    "input_tokens": 292,
+    "output_tokens": 64,
+    "failures": []
+   },
+   "extract-09": {
+    "text": "{\"score\": 153.0, \"interval_low\": 151.5, \"interval_high\": 154.8}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3430492081679404,
+    "input_tokens": 235,
+    "output_tokens": 33,
+    "failures": []
+   },
+   "extract-10": {
+    "text": "{\"fable_5_1\": \"2026-09-01\", \"fable_5_2\": \"2026-11-09\", \"mythos_5_2\": null}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.737519499845803,
+    "input_tokens": 219,
+    "output_tokens": 88,
+    "failures": []
+   },
+   "answer-01": {
+    "text": "1 July",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.7841920000500977,
+    "input_tokens": 467,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "answer-02": {
+    "text": "The Commerce Department",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.943760999944061,
+    "input_tokens": 462,
+    "output_tokens": 9,
+    "failures": []
+   },
+   "answer-03": {
+    "text": "The Telegraph",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.9379482907243073,
+    "input_tokens": 473,
+    "output_tokens": 34,
+    "failures": []
+   },
+   "answer-04": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.6940490840934217,
+    "input_tokens": 458,
+    "output_tokens": 14,
+    "failures": []
+   },
+   "answer-05": {
+    "text": "About \u00a3250 million.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.6300051668658853,
+    "input_tokens": 658,
+    "output_tokens": 71,
+    "failures": []
+   },
+   "answer-06": {
+    "text": "Doubleword",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0949017088860273,
+    "input_tokens": 665,
+    "output_tokens": 7,
+    "failures": []
+   },
+   "answer-07": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0455525000579655,
+    "input_tokens": 657,
+    "output_tokens": 14,
+    "failures": []
+   },
+   "answer-08": {
+    "text": "18 GB",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0900041246786714,
+    "input_tokens": 711,
+    "output_tokens": 6,
+    "failures": []
+   },
+   "answer-09": {
+    "text": "GeoBench",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.609529749955982,
+    "input_tokens": 729,
+    "output_tokens": 7,
+    "failures": []
+   },
+   "answer-10": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.044063791166991,
+    "input_tokens": 721,
+    "output_tokens": 14,
+    "failures": []
+   },
+   "tools-01": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "list_lanes",
+      "args": {}
+     }
+    ],
+    "error": null,
+    "seconds": 1.755807208828628,
+    "input_tokens": 1027,
+    "output_tokens": 28,
+    "failures": []
+   },
+   "tools-02": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "recent_posts",
+      "args": {
+       "limit": 3
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.3267377922311425,
+    "input_tokens": 1027,
+    "output_tokens": 50,
+    "failures": []
+   },
+   "tools-03": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "recent_posts",
+      "args": {
+       "lane": "go"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.307376000098884,
+    "input_tokens": 1027,
+    "output_tokens": 50,
+    "failures": []
+   },
+   "tools-04": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "fuzz testing"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.5455231666564941,
+    "input_tokens": 1029,
+    "output_tokens": 53,
+    "failures": []
+   },
+   "tools-05": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "uncertainty",
+       "lane": "world-models",
+       "limit": 10
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.721236458979547,
+    "input_tokens": 1039,
+    "output_tokens": 98,
+    "failures": []
+   },
+   "tools-06": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "get_post",
+      "args": {
+       "url": "/go/generics-late-to-the-party/"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 2.235824500210583,
+    "input_tokens": 1037,
+    "output_tokens": 60,
+    "failures": []
+   },
+   "tools-07": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "get_post",
+      "args": {
+       "url": "/sovereignty/when-the-api-gets-switched-off/"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.5981947910040617,
+    "input_tokens": 1050,
+    "output_tokens": 67,
+    "failures": []
+   },
+   "tools-08": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "Article 50"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.0078512919135392,
+    "input_tokens": 1026,
+    "output_tokens": 51,
+    "failures": []
+   },
+   "tools-09": {
+    "text": "Lisbon is the capital of Portugal, but I can only help you find posts on stepinto.dev.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.6897057089954615,
+    "input_tokens": 1028,
+    "output_tokens": 35,
+    "failures": []
+   },
+   "tools-10": {
+    "text": "Glad it helped, and happy reading on stepinto.dev!",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.9829332502558827,
+    "input_tokens": 1027,
+    "output_tokens": 23,
+    "failures": []
+   },
+   "rewrite-01": {
+    "text": "The server handles the tricky bit: calculating offsets.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.6613390003331006,
+    "input_tokens": 130,
+    "output_tokens": 42,
+    "failures": []
+   },
+   "rewrite-02": {
+    "text": "We use a strong caching layer to optimise the colour pipeline.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0263123330660164,
+    "input_tokens": 134,
+    "output_tokens": 23,
+    "failures": []
+   },
+   "rewrite-03": {
+    "text": "Go's tooling fits together smoothly: gofmt, go vet and the analyser work in concert.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.8630712497979403,
+    "input_tokens": 146,
+    "output_tokens": 93,
+    "failures": []
+   },
+   "rewrite-04": {
+    "text": "It genuinely doesn't have them: no inheritance, no exceptions.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.4733235840685666,
+    "input_tokens": 136,
+    "output_tokens": 60,
+    "failures": []
+   },
+   "rewrite-05": {
+    "text": "Teams use the catalogue to prioritise labour costs across the organisation.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.9301631669513881,
+    "input_tokens": 136,
+    "output_tokens": 26,
+    "failures": []
+   },
+   "rewrite-06": {
+    "text": "Porting My JSON Parser to Go Exposed Five Bugs Tests Missed",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 4.688529207836837,
+    "input_tokens": 195,
+    "output_tokens": 474,
+    "failures": []
+   },
+   "rewrite-07": {
+    "text": "Where the Official Python SDK Loses 450 ms to a Plain Client",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.7130017089657485,
+    "input_tokens": 175,
+    "output_tokens": 321,
+    "failures": []
+   },
+   "rewrite-08": {
+    "text": "Article 26 Explained Clause by Clause for AI Act Deployers",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.683597791939974,
+    "input_tokens": 203,
+    "output_tokens": 251,
+    "failures": []
+   },
+   "rewrite-09": {
+    "text": "One GPU Runs an Open Model That Matches Last November's Frontier",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.651912040542811,
+    "input_tokens": 217,
+    "output_tokens": 244,
+    "failures": []
+   },
+   "rewrite-10": {
+    "text": "Sinterklaas Steams In from Spain on a Delft Tile by the Hearth",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.1339689157903194,
+    "input_tokens": 187,
+    "output_tokens": 31,
+    "failures": []
+   }
+  },
+  "qwen4": {
+   "lane-01": {
+    "text": "Hot Path",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3642993331886828,
+    "input_tokens": 265,
+    "output_tokens": 21,
+    "failures": []
+   },
+   "lane-02": {
+    "text": "Go",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.9175221254117787,
+    "input_tokens": 243,
+    "output_tokens": 34,
+    "failures": []
+   },
+   "lane-03": {
+    "text": "Go",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.2594256666488945,
+    "input_tokens": 290,
+    "output_tokens": 20,
+    "failures": []
+   },
+   "lane-04": {
+    "text": "Sovereignty",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 10.525103750173002,
+    "input_tokens": 304,
+    "output_tokens": 255,
+    "failures": []
+   },
+   "lane-05": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.7485502078197896,
+    "input_tokens": 261,
+    "output_tokens": 49,
+    "failures": []
+   },
+   "lane-06": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.2419039169326425,
+    "input_tokens": 252,
+    "output_tokens": 24,
+    "failures": []
+   },
+   "lane-07": {
+    "text": "Patterns",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.1377252088859677,
+    "input_tokens": 276,
+    "output_tokens": 21,
+    "failures": []
+   },
+   "lane-08": {
+    "text": "AI Law",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.6361897918395698,
+    "input_tokens": 292,
+    "output_tokens": 7,
+    "failures": []
+   },
+   "lane-09": {
+    "text": "Specials",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.50656162481755,
+    "input_tokens": 255,
+    "output_tokens": 58,
+    "failures": []
+   },
+   "lane-10": {
+    "text": "Sovereignty",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.499645041767508,
+    "input_tokens": 287,
+    "output_tokens": 86,
+    "failures": []
+   },
+   "extract-01": {
+    "text": "{\"amount_gbp_millions\": 146.8, \"companies\": [\"Fractile\", \"OLIX\", \"Lumai\"]}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.1311077922582626,
+    "input_tokens": 188,
+    "output_tokens": 80,
+    "failures": []
+   },
+   "extract-02": {
+    "text": "{\"company\": \"Doubleword\", \"contract_gbp_millions\": 2, \"programme_gbp_millions\": 180}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.975479042157531,
+    "input_tokens": 201,
+    "output_tokens": 106,
+    "failures": []
+   },
+   "extract-03": {
+    "text": "{\"model\": \"Qwen 3.8 27B\", \"parameters_billions\": 27, \"licence\": \"Apache 2.0\", \"released\": \"2026-08-14\", \"weights_gb\": 54, \"developer\": \"Alibaba\"}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 4.697908625006676,
+    "input_tokens": 174,
+    "output_tokens": 132,
+    "failures": []
+   },
+   "extract-04": {
+    "text": "{\"date\": \"2026-06-12\", \"time_24h\": \"17:21\", \"company\": \"Anthropic\"}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.698322582989931,
+    "input_tokens": 142,
+    "output_tokens": 75,
+    "failures": []
+   },
+   "extract-05": {
+    "text": "{\"district_ruling\": \"2026-08-27\", \"appeal_ruling\": \"2026-09-25\", \"appeal_votes_for\": 2, \"appeal_votes_against\": 1}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 10.724103250075132,
+    "input_tokens": 160,
+    "output_tokens": 268,
+    "failures": []
+   },
+   "extract-06": {
+    "text": "{\"total_gbp_millions\": 140, \"procurement_gbp_millions\": 80, \"investments_gbp_millions\": 60}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.9630747917108238,
+    "input_tokens": 198,
+    "output_tokens": 116,
+    "failures": []
+   },
+   "extract-07": {
+    "text": "{\"enterprises_surveyed\": 145, \"leaving_closed_apis_percent\": 16, \"surveyed_by\": \"VentureBeat\"}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.23245120793581,
+    "input_tokens": 182,
+    "output_tokens": 95,
+    "failures": []
+   },
+   "extract-08": {
+    "text": "{\"deepseek_v4_1_flash\": 9.6, \"claude_opus_4_8\": 8.3, \"claude_fable_5\": 16.1, \"claude_fable_5_2\": 41.2}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 7.8882609168067575,
+    "input_tokens": 227,
+    "output_tokens": 200,
+    "failures": []
+   },
+   "extract-09": {
+    "text": "{\"score\": 153.0, \"interval_low\": 151.5, \"interval_high\": 154.8}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.285300666000694,
+    "input_tokens": 195,
+    "output_tokens": 64,
+    "failures": []
+   },
+   "extract-10": {
+    "text": "{\"fable_5_1\": \"2026-09-01\", \"fable_5_2\": \"2026-11-09\", \"mythos_5_2\": null}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 10.633260125294328,
+    "input_tokens": 180,
+    "output_tokens": 214,
+    "failures": []
+   },
+   "answer-01": {
+    "text": "1 July",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.068267249967903,
+    "input_tokens": 352,
+    "output_tokens": 21,
+    "failures": []
+   },
+   "answer-02": {
+    "text": "The Commerce Department.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0278512500226498,
+    "input_tokens": 345,
+    "output_tokens": 18,
+    "failures": []
+   },
+   "answer-03": {
+    "text": "The Telegraph",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.6297085830010474,
+    "input_tokens": 350,
+    "output_tokens": 7,
+    "failures": []
+   },
+   "answer-04": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.2938400828279555,
+    "input_tokens": 343,
+    "output_tokens": 30,
+    "failures": []
+   },
+   "answer-05": {
+    "text": "\u00a3250 million.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 6.16353362519294,
+    "input_tokens": 517,
+    "output_tokens": 100,
+    "failures": []
+   },
+   "answer-06": {
+    "text": "Doubleword",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.5480016660876572,
+    "input_tokens": 516,
+    "output_tokens": 16,
+    "failures": []
+   },
+   "answer-07": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 4.418842625338584,
+    "input_tokens": 517,
+    "output_tokens": 73,
+    "failures": []
+   },
+   "answer-08": {
+    "text": "18 GB.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3232086249627173,
+    "input_tokens": 580,
+    "output_tokens": 23,
+    "failures": []
+   },
+   "answer-09": {
+    "text": "GeoBench, by 46 points.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.936648125294596,
+    "input_tokens": 590,
+    "output_tokens": 77,
+    "failures": []
+   },
+   "answer-10": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.9228796670213342,
+    "input_tokens": 589,
+    "output_tokens": 35,
+    "failures": []
+   },
+   "tools-01": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "list_lanes",
+      "args": {}
+     }
+    ],
+    "error": null,
+    "seconds": 1.4700055830180645,
+    "input_tokens": 660,
+    "output_tokens": 33,
+    "failures": []
+   },
+   "tools-02": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "recent_posts",
+      "args": {
+       "limit": 3
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 2.1088227909058332,
+    "input_tokens": 660,
+    "output_tokens": 47,
+    "failures": []
+   },
+   "tools-03": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "recent_posts",
+      "args": {
+       "lane": "go",
+       "limit": 5
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 2.794204916805029,
+    "input_tokens": 661,
+    "output_tokens": 62,
+    "failures": []
+   },
+   "tools-04": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "fuzz testing"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.489636667072773,
+    "input_tokens": 659,
+    "output_tokens": 28,
+    "failures": []
+   },
+   "tools-05": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "uncertainty",
+       "lane": "world-models",
+       "limit": 10
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 2.606899832841009,
+    "input_tokens": 667,
+    "output_tokens": 55,
+    "failures": []
+   },
+   "tools-06": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "get_post",
+      "args": {
+       "url": "/go/generics-late-to-the-party/"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 2.310082874726504,
+    "input_tokens": 668,
+    "output_tokens": 52,
+    "failures": []
+   },
+   "tools-07": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "get_post",
+      "args": {
+       "url": "/sovereignty/when-the-api-gets-switched-off/"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 3.477274208329618,
+    "input_tokens": 674,
+    "output_tokens": 84,
+    "failures": []
+   },
+   "tools-08": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "Article 50"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 2.5154728749766946,
+    "input_tokens": 660,
+    "output_tokens": 62,
+    "failures": []
+   },
+   "tools-09": {
+    "text": "Lisbon.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.104884207714349,
+    "input_tokens": 660,
+    "output_tokens": 25,
+    "failures": []
+   },
+   "tools-10": {
+    "text": "You're welcome \u2014 happy to help if you need anything else.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.6017166250385344,
+    "input_tokens": 659,
+    "output_tokens": 42,
+    "failures": []
+   },
+   "rewrite-01": {
+    "text": "The server handles the tricky bit, which is calculating offsets.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.0915164169855416,
+    "input_tokens": 99,
+    "output_tokens": 83,
+    "failures": []
+   },
+   "rewrite-02": {
+    "text": "We use a strong caching layer to optimise the colour pipeline.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.8789942916482687,
+    "input_tokens": 100,
+    "output_tokens": 77,
+    "failures": []
+   },
+   "rewrite-03": {
+    "text": "Go's tooling is well integrated, with gofmt, go vet and the analyzer working together.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 6.9391641253605485,
+    "input_tokens": 109,
+    "output_tokens": 185,
+    "failures": [
+     "not_contains: contains ['analyzer']",
+     "contains: missing ['analyser']"
+    ]
+   },
+   "rewrite-04": {
+    "text": "It genuinely does not have them: no inheritance and no exceptions.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.9270372916944325,
+    "input_tokens": 101,
+    "output_tokens": 111,
+    "failures": []
+   },
+   "rewrite-05": {
+    "text": "Teams use the catalogue to prioritise labour costs across the organisation.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.7922089169733226,
+    "input_tokens": 100,
+    "output_tokens": 74,
+    "failures": []
+   },
+   "rewrite-06": {
+    "text": "Go's built-in fuzzer found five bugs my tests missed",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 18.040227459277958,
+    "input_tokens": 160,
+    "output_tokens": 453,
+    "failures": []
+   },
+   "rewrite-07": {
+    "text": "Where 450 ms of Python SDK overhead actually goes",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 6.411155541893095,
+    "input_tokens": 153,
+    "output_tokens": 169,
+    "failures": []
+   },
+   "rewrite-08": {
+    "text": "Article 26 explained clause by clause for high risk AI deployers",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 24.31683999998495,
+    "input_tokens": 165,
+    "output_tokens": 716,
+    "failures": []
+   },
+   "rewrite-09": {
+    "text": "Open weights close the gap on one GPU, except for agents",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 6.292875500395894,
+    "input_tokens": 175,
+    "output_tokens": 175,
+    "failures": []
+   },
+   "rewrite-10": {
+    "text": "A Delft Hearth Tile With Sinterklaas on the Steamboat Bow",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 15.729964250233024,
+    "input_tokens": 150,
+    "output_tokens": 392,
+    "failures": []
+   }
+  },
+  "qwen38": {
+   "lane-01": {
+    "text": "Hot Path",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 14.259568041656166,
+    "input_tokens": 291,
+    "output_tokens": 182,
+    "failures": []
+   },
+   "lane-02": {
+    "text": "Go",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 7.67785175004974,
+    "input_tokens": 269,
+    "output_tokens": 81,
+    "failures": []
+   },
+   "lane-03": {
+    "text": "Go",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 8.361698874738067,
+    "input_tokens": 316,
+    "output_tokens": 117,
+    "failures": []
+   },
+   "lane-04": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 50.98846941720694,
+    "input_tokens": 330,
+    "output_tokens": 722,
+    "failures": [
+     "equals: wanted exactly 'Sovereignty', got 'World Models'"
+    ]
+   },
+   "lane-05": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 11.743920374661684,
+    "input_tokens": 287,
+    "output_tokens": 181,
+    "failures": []
+   },
+   "lane-06": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 11.258838875219226,
+    "input_tokens": 278,
+    "output_tokens": 164,
+    "failures": []
+   },
+   "lane-07": {
+    "text": "Patterns",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 7.475595124997199,
+    "input_tokens": 302,
+    "output_tokens": 100,
+    "failures": []
+   },
+   "lane-08": {
+    "text": "AI Law",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 6.936138375196606,
+    "input_tokens": 318,
+    "output_tokens": 91,
+    "failures": []
+   },
+   "lane-09": {
+    "text": "Specials",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 13.504861042369157,
+    "input_tokens": 281,
+    "output_tokens": 177,
+    "failures": []
+   },
+   "lane-10": {
+    "text": "Sovereignty",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 18.667671207804233,
+    "input_tokens": 313,
+    "output_tokens": 226,
+    "failures": []
+   },
+   "extract-01": {
+    "text": "{\"amount_gbp_millions\":146.8,\"companies\":[\"Fractile\",\"OLIX\",\"Lumai\"]}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 9.808731459081173,
+    "input_tokens": 214,
+    "output_tokens": 119,
+    "failures": []
+   },
+   "extract-02": {
+    "text": "{\n  \"company\": \"Doubleword\",\n  \"contract_gbp_millions\": 2,\n  \"programme_gbp_millions\": 180\n}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 11.842569875065237,
+    "input_tokens": 227,
+    "output_tokens": 145,
+    "failures": []
+   },
+   "extract-03": {
+    "text": "{\n  \"model\": \"Qwen 3.8 27B\",\n  \"parameters_billions\": 27,\n  \"licence\": \"Apache 2.0\",\n  \"released\": \"2026-08-14\",\n  \"weights_gb\": 54,\n  \"developer\": \"Alibaba\"\n}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 22.941091707907617,
+    "input_tokens": 200,
+    "output_tokens": 298,
+    "failures": []
+   },
+   "extract-04": {
+    "text": "{\n  \"date\": \"2026-06-12\",\n  \"time_24h\": \"17:21\",\n  \"company\": \"Anthropic\"\n}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 13.397041665855795,
+    "input_tokens": 168,
+    "output_tokens": 180,
+    "failures": []
+   },
+   "extract-05": {
+    "text": "{\n  \"district_ruling\": \"2026-08-27\",\n  \"appeal_ruling\": \"2026-09-25\",\n  \"appeal_votes_for\": 2,\n  \"appeal_votes_against\": 1\n}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 25.564401917159557,
+    "input_tokens": 186,
+    "output_tokens": 321,
+    "failures": []
+   },
+   "extract-06": {
+    "text": "{\"total_gbp_millions\":140,\"procurement_gbp_millions\":80,\"investments_gbp_millions\":60}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 11.178574540652335,
+    "input_tokens": 224,
+    "output_tokens": 143,
+    "failures": []
+   },
+   "extract-07": {
+    "text": "{\n  \"enterprises_surveyed\": 145,\n  \"leaving_closed_apis_percent\": 16,\n  \"surveyed_by\": \"VentureBeat\"\n}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 17.046659749932587,
+    "input_tokens": 208,
+    "output_tokens": 202,
+    "failures": []
+   },
+   "extract-08": {
+    "text": "{\n  \"deepseek_v4_1_flash\": 9.6,\n  \"claude_opus_4_8\": 8.3,\n  \"claude_fable_5\": 16.1,\n  \"claude_fable_5_2\": 41.2\n}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 29.793520458973944,
+    "input_tokens": 253,
+    "output_tokens": 337,
+    "failures": []
+   },
+   "extract-09": {
+    "text": "{\"score\":153.0,\"interval_low\":151.5,\"interval_high\":154.8}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 20.873646708205342,
+    "input_tokens": 221,
+    "output_tokens": 246,
+    "failures": []
+   },
+   "extract-10": {
+    "text": "{\n  \"fable_5_1\": \"2026-09-01\",\n  \"fable_5_2\": \"2026-11-09\",\n  \"mythos_5_2\": null\n}",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 46.2868775408715,
+    "input_tokens": 206,
+    "output_tokens": 338,
+    "failures": []
+   },
+   "answer-01": {
+    "text": "1 July",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 8.004688834305853,
+    "input_tokens": 378,
+    "output_tokens": 58,
+    "failures": []
+   },
+   "answer-02": {
+    "text": "Commerce Department",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 8.882211624644697,
+    "input_tokens": 371,
+    "output_tokens": 74,
+    "failures": []
+   },
+   "answer-03": {
+    "text": "The Telegraph",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 7.934976750053465,
+    "input_tokens": 376,
+    "output_tokens": 62,
+    "failures": []
+   },
+   "answer-04": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 10.611585292033851,
+    "input_tokens": 369,
+    "output_tokens": 75,
+    "failures": []
+   },
+   "answer-05": {
+    "text": "\u00a3250m",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 26.289097332861274,
+    "input_tokens": 543,
+    "output_tokens": 139,
+    "failures": []
+   },
+   "answer-06": {
+    "text": "Doubleword",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 12.068959542084485,
+    "input_tokens": 542,
+    "output_tokens": 69,
+    "failures": []
+   },
+   "answer-07": {
+    "text": "No published total.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 24.794948208145797,
+    "input_tokens": 543,
+    "output_tokens": 109,
+    "failures": [
+     "equals: wanted exactly 'NOT IN DOCUMENT', got 'No published total.'"
+    ]
+   },
+   "answer-08": {
+    "text": "18 GB",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 11.095295584294945,
+    "input_tokens": 606,
+    "output_tokens": 60,
+    "failures": []
+   },
+   "answer-09": {
+    "text": "GeoBench",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 19.489412874914706,
+    "input_tokens": 616,
+    "output_tokens": 91,
+    "failures": []
+   },
+   "answer-10": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 26.417648375034332,
+    "input_tokens": 615,
+    "output_tokens": 143,
+    "failures": []
+   },
+   "tools-01": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "list_lanes",
+      "args": {}
+     }
+    ],
+    "error": null,
+    "seconds": 10.538259374909103,
+    "input_tokens": 796,
+    "output_tokens": 36,
+    "failures": []
+   },
+   "tools-02": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "recent_posts",
+      "args": {
+       "limit": 3
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 11.207349374890327,
+    "input_tokens": 796,
+    "output_tokens": 50,
+    "failures": []
+   },
+   "tools-03": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "recent_posts",
+      "args": {
+       "lane": "go"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 11.331467625219375,
+    "input_tokens": 797,
+    "output_tokens": 52,
+    "failures": []
+   },
+   "tools-04": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "fuzz testing"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 5.37150637479499,
+    "input_tokens": 795,
+    "output_tokens": 50,
+    "failures": []
+   },
+   "tools-05": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "uncertainty",
+       "lane": "world-models",
+       "limit": 10
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 11.119063958991319,
+    "input_tokens": 803,
+    "output_tokens": 100,
+    "failures": []
+   },
+   "tools-06": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "get_post",
+      "args": {
+       "url": "/go/generics-late-to-the-party/"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 7.278074458241463,
+    "input_tokens": 804,
+    "output_tokens": 65,
+    "failures": []
+   },
+   "tools-07": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "get_post",
+      "args": {
+       "url": "/sovereignty/when-the-api-gets-switched-off/"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 13.024694916792214,
+    "input_tokens": 810,
+    "output_tokens": 122,
+    "failures": []
+   },
+   "tools-08": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "Article 50"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 11.611728999763727,
+    "input_tokens": 796,
+    "output_tokens": 108,
+    "failures": []
+   },
+   "tools-09": {
+    "text": "The capital of Portugal is Lisbon.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 8.980167041998357,
+    "input_tokens": 796,
+    "output_tokens": 83,
+    "failures": []
+   },
+   "tools-10": {
+    "text": "You're welcome!",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 8.545216625090688,
+    "input_tokens": 795,
+    "output_tokens": 69,
+    "failures": []
+   },
+   "rewrite-01": {
+    "text": "The server handles the tricky bit: calculating offsets.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 24.474840083159506,
+    "input_tokens": 125,
+    "output_tokens": 206,
+    "failures": []
+   },
+   "rewrite-02": {
+    "text": "We use a reliable caching layer to optimise the colour pipeline.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 30.729528249707073,
+    "input_tokens": 126,
+    "output_tokens": 272,
+    "failures": []
+   },
+   "rewrite-03": {
+    "text": "The Go tooling environment is well integrated: gofmt, go vet and the analyzer work together.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 47.00190187478438,
+    "input_tokens": 135,
+    "output_tokens": 466,
+    "failures": [
+     "not_contains: contains ['analyzer']",
+     "contains: missing ['analyser']"
+    ]
+   },
+   "rewrite-04": {
+    "text": "It genuinely doesn't have them: no inheritance, no exceptions.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 24.60324824973941,
+    "input_tokens": 127,
+    "output_tokens": 247,
+    "failures": []
+   },
+   "rewrite-05": {
+    "text": "Teams use the catalogue to prioritise labour costs across the organisation.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 20.34562158305198,
+    "input_tokens": 126,
+    "output_tokens": 194,
+    "failures": []
+   },
+   "rewrite-06": {
+    "text": "Go fuzzer found five faults in JSON parser",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 34.35028583416715,
+    "input_tokens": 186,
+    "output_tokens": 321,
+    "failures": []
+   },
+   "rewrite-07": {
+    "text": "Official Python SDK Adds 450 ms to a 140 ms Call",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 92.44861212465912,
+    "input_tokens": 179,
+    "output_tokens": 922,
+    "failures": []
+   },
+   "rewrite-08": {
+    "text": "Article 26 deployer duties explained",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 29.356589540839195,
+    "input_tokens": 191,
+    "output_tokens": 298,
+    "failures": []
+   },
+   "rewrite-09": {
+    "text": "One 80GB GPU Matches the Closed Frontier",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 71.03189133293927,
+    "input_tokens": 201,
+    "output_tokens": 703,
+    "failures": []
+   },
+   "rewrite-10": {
+    "text": "Delft tile shows Sinterklaas arriving by steamboat",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 68.45148370834067,
+    "input_tokens": 176,
+    "output_tokens": 828,
+    "failures": []
+   }
+  },
+  "mistral": {
+   "lane-01": {
+    "text": "Hot Path",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.253760708961636,
+    "input_tokens": 237,
+    "output_tokens": 3,
+    "failures": []
+   },
+   "lane-02": {
+    "text": "Go",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.2202877909876406,
+    "input_tokens": 216,
+    "output_tokens": 2,
+    "failures": []
+   },
+   "lane-03": {
+    "text": "Go",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3704634169116616,
+    "input_tokens": 264,
+    "output_tokens": 2,
+    "failures": []
+   },
+   "lane-04": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3706502499990165,
+    "input_tokens": 275,
+    "output_tokens": 3,
+    "failures": [
+     "equals: wanted exactly 'Sovereignty', got 'World Models'"
+    ]
+   },
+   "lane-05": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.0031656250357628,
+    "input_tokens": 234,
+    "output_tokens": 3,
+    "failures": []
+   },
+   "lane-06": {
+    "text": "World Models",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.969823915977031,
+    "input_tokens": 227,
+    "output_tokens": 3,
+    "failures": []
+   },
+   "lane-07": {
+    "text": "Patterns",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.2658724170178175,
+    "input_tokens": 249,
+    "output_tokens": 2,
+    "failures": []
+   },
+   "lane-08": {
+    "text": "AI Law",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3068441250361502,
+    "input_tokens": 266,
+    "output_tokens": 3,
+    "failures": []
+   },
+   "lane-09": {
+    "text": "Specials",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.3009835830889642,
+    "input_tokens": 228,
+    "output_tokens": 3,
+    "failures": []
+   },
+   "lane-10": {
+    "text": "Sovereignty",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.2988398750312626,
+    "input_tokens": 260,
+    "output_tokens": 4,
+    "failures": []
+   },
+   "extract-01": {
+    "text": "```json\n{\n  \"amount_gbp_millions\": 146.8,\n  \"companies\": [\"Fractile\", \"OLIX\", \"Lumai\"]\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 4.988887624815106,
+    "input_tokens": 168,
+    "output_tokens": 42,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"amount_gbp_millions\": 146.8, ...'"
+    ]
+   },
+   "extract-02": {
+    "text": "```json\n{\n  \"company\": \"Doubleword\",\n  \"contract_gbp_millions\": 2,\n  \"programme_gbp_millions\": 180\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 4.949971832800657,
+    "input_tokens": 184,
+    "output_tokens": 42,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"company\": \"Doubleword\", \"cont...'"
+    ]
+   },
+   "extract-03": {
+    "text": "```json\n{\n  \"model\": \"Qwen 3.8 27B\",\n  \"parameters_billions\": 27,\n  \"licence\": \"Apache 2.0\",\n  \"released\": \"2026-08-14\",\n  \"weights_gb\": 54,\n  \"developer\": \"Alibaba\"\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 8.419553583022207,
+    "input_tokens": 157,
+    "output_tokens": 83,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"model\": \"Qwen 3.8 27B\", \"para...'"
+    ]
+   },
+   "extract-04": {
+    "text": "```json\n{\n  \"date\": \"2026-06-12\",\n  \"time_24h\": \"17:21\",\n  \"company\": \"Anthropic\"\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 4.8292599581182,
+    "input_tokens": 122,
+    "output_tokens": 47,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"date\": \"2026-06-12\", \"time_24...'"
+    ]
+   },
+   "extract-05": {
+    "text": "```json\n{\n  \"district_ruling\": \"2026-08-27\",\n  \"appeal_ruling\": \"2026-09-25\",\n  \"appeal_votes_for\": 2,\n  \"appeal_votes_against\": 1\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 6.769250749610364,
+    "input_tokens": 141,
+    "output_tokens": 67,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"district_ruling\": \"2026-08-27...'"
+    ]
+   },
+   "extract-06": {
+    "text": "```json\n{\n  \"total_gbp_millions\": 140,\n  \"procurement_gbp_millions\": 80,\n  \"investments_gbp_millions\": 60\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 5.878677166067064,
+    "input_tokens": 181,
+    "output_tokens": 51,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"total_gbp_millions\": 140, \"pr...'"
+    ]
+   },
+   "extract-07": {
+    "text": "```json\n{\n  \"enterprises_surveyed\": 145,\n  \"leaving_closed_apis_percent\": 16,\n  \"surveyed_by\": \"VentureBeat\"\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 6.370643958915025,
+    "input_tokens": 169,
+    "output_tokens": 47,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"enterprises_surveyed\": 145, \"...'"
+    ]
+   },
+   "extract-08": {
+    "text": "```json\n{\n  \"deepseek_v4_1_flash\": 9.6,\n  \"claude_opus_4_8\": 8.3,\n  \"claude_fable_5\": 16.1,\n  \"claude_fable_5_2\": 41.2\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 7.867791375145316,
+    "input_tokens": 207,
+    "output_tokens": 71,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"deepseek_v4_1_flash\": 9.6, \"c...'"
+    ]
+   },
+   "extract-09": {
+    "text": "```json\n{\n  \"score\": 153.0,\n  \"interval_low\": 151.5,\n  \"interval_high\": 154.8\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 4.152517708018422,
+    "input_tokens": 174,
+    "output_tokens": 42,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"score\": 153.0, \"interval_low\"...'"
+    ]
+   },
+   "extract-10": {
+    "text": "```json\n{\n  \"fable_5_1\": \"2026-09-01\",\n  \"fable_5_2\": \"2026-11-09\",\n  \"mythos_5_2\": null\n}\n```",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 13.894237582571805,
+    "input_tokens": 159,
+    "output_tokens": 61,
+    "failures": [
+     "json: reply is not JSON, it starts '```json { \"fable_5_1\": \"2026-09-01\", \"fa...'"
+    ]
+   },
+   "answer-01": {
+    "text": "1 July",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.0397093752399087,
+    "input_tokens": 323,
+    "output_tokens": 3,
+    "failures": []
+   },
+   "answer-02": {
+    "text": "Commerce Department",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.2995457500219345,
+    "input_tokens": 316,
+    "output_tokens": 3,
+    "failures": []
+   },
+   "answer-03": {
+    "text": "The Telegraph",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.34860525000840425,
+    "input_tokens": 321,
+    "output_tokens": 3,
+    "failures": []
+   },
+   "answer-04": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.48453549994155765,
+    "input_tokens": 314,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "answer-05": {
+    "text": "\u00a3250m",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.4424141249619424,
+    "input_tokens": 496,
+    "output_tokens": 6,
+    "failures": []
+   },
+   "answer-06": {
+    "text": "Doubleword won the contract.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.5755095421336591,
+    "input_tokens": 495,
+    "output_tokens": 7,
+    "failures": []
+   },
+   "answer-07": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.4749425840564072,
+    "input_tokens": 496,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "answer-08": {
+    "text": "18 GB.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.6280783750116825,
+    "input_tokens": 552,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "answer-09": {
+    "text": "GeoBench, 46 points.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.903031290974468,
+    "input_tokens": 562,
+    "output_tokens": 9,
+    "failures": []
+   },
+   "answer-10": {
+    "text": "NOT IN DOCUMENT",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.6120242080651224,
+    "input_tokens": 561,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "tools-01": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "list_lanes",
+      "args": {}
+     }
+    ],
+    "error": null,
+    "seconds": 7.726377624552697,
+    "input_tokens": 552,
+    "output_tokens": 22,
+    "failures": []
+   },
+   "tools-02": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "recent_posts",
+      "args": {
+       "limit": 3
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 7.12016687495634,
+    "input_tokens": 552,
+    "output_tokens": 13,
+    "failures": []
+   },
+   "tools-03": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "recent_posts",
+      "args": {
+       "lane": "go"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 0.882431291975081,
+    "input_tokens": 553,
+    "output_tokens": 13,
+    "failures": []
+   },
+   "tools-04": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "fuzz testing"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.1303018750622869,
+    "input_tokens": 552,
+    "output_tokens": 14,
+    "failures": []
+   },
+   "tools-05": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "uncertainty",
+       "lane": "world-models",
+       "limit": 10
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 2.5187545837834477,
+    "input_tokens": 559,
+    "output_tokens": 30,
+    "failures": []
+   },
+   "tools-06": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "get_post",
+      "args": {
+       "url": "/go/generics-late-to-the-party/"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.7549344589933753,
+    "input_tokens": 560,
+    "output_tokens": 21,
+    "failures": []
+   },
+   "tools-07": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "get_post",
+      "args": {
+       "url": "/sovereignty/when-the-api-gets-switched-off/"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 2.3258557082153857,
+    "input_tokens": 566,
+    "output_tokens": 25,
+    "failures": []
+   },
+   "tools-08": {
+    "text": "",
+    "tool_calls": [
+     {
+      "name": "search_posts",
+      "args": {
+       "query": "Article 50"
+      }
+     }
+    ],
+    "error": null,
+    "seconds": 1.51540945796296,
+    "input_tokens": 553,
+    "output_tokens": 15,
+    "failures": []
+   },
+   "tools-09": {
+    "text": "Lisbon is the capital of Portugal.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 0.8078601667657495,
+    "input_tokens": 552,
+    "output_tokens": 10,
+    "failures": []
+   },
+   "tools-10": {
+    "text": "You're welcome.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.2123279580846429,
+    "input_tokens": 551,
+    "output_tokens": 5,
+    "failures": []
+   },
+   "rewrite-01": {
+    "text": "The server manages the complex task of calculating offsets.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.194710624869913,
+    "input_tokens": 79,
+    "output_tokens": 11,
+    "failures": []
+   },
+   "rewrite-02": {
+    "text": "We use a strong caching layer to improve the colour pipeline.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.85485779074952,
+    "input_tokens": 79,
+    "output_tokens": 13,
+    "failures": []
+   },
+   "rewrite-03": {
+    "text": "The set of Go tools operates smoothly: gofmt, go vet and the analyzer function in unison.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.9856939581222832,
+    "input_tokens": 87,
+    "output_tokens": 22,
+    "failures": [
+     "not_contains: contains ['analyzer']",
+     "contains: missing ['analyser']"
+    ]
+   },
+   "rewrite-04": {
+    "text": "It truly lacks these features\u2014no inheritance, no exceptions.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.116191125009209,
+    "input_tokens": 80,
+    "output_tokens": 13,
+    "failures": [
+     "not_contains: contains ['\u2014']"
+    ]
+   },
+   "rewrite-05": {
+    "text": "Teams use the catalogue to prioritise labour costs across the organisation.",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.2591274580918252,
+    "input_tokens": 80,
+    "output_tokens": 14,
+    "failures": []
+   },
+   "rewrite-06": {
+    "text": "Go Fuzzer Uncovers Faults in npm Package",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.2159123332239687,
+    "input_tokens": 139,
+    "output_tokens": 13,
+    "failures": []
+   },
+   "rewrite-07": {
+    "text": "Python SDK Slows Down Your API Calls by 450ms",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 3.0218946249224246,
+    "input_tokens": 131,
+    "output_tokens": 16,
+    "failures": []
+   },
+   "rewrite-08": {
+    "text": "Understanding Article 26 of the AI Act",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.9042582083493471,
+    "input_tokens": 144,
+    "output_tokens": 11,
+    "failures": []
+   },
+   "rewrite-09": {
+    "text": "Unlocking the Power of GPU for Advanced Model Training",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 2.2480474170297384,
+    "input_tokens": 156,
+    "output_tokens": 12,
+    "failures": []
+   },
+   "rewrite-10": {
+    "text": "Delft's Dutch Tradition: Saint Nicholas' Steamboat Arrival",
+    "tool_calls": [],
+    "error": null,
+    "seconds": 1.4683527499437332,
+    "input_tokens": 127,
+    "output_tokens": 14,
+    "failures": [
+     "not_contains: contains [':']"
+    ]
+   }
+  }
+ }
+}
